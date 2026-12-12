@@ -6,7 +6,9 @@
 <header><a class="logo" href="index.html"><img src="../logo.png" alt="SYN logo"></a><nav><a href="index.html">Home</a><a href="about.html">About</a><a href="vision.html">Vision</a><a href="mission.html">Mission</a><a href="consultations.html">Youth Agenda Consultations</a><a href="join.html">Join us</a><a href="login.html">Members login</a><a href="contact.html" aria-current="page">Contact us</a><a class="lang" href="../contact.html" hreflang="ar" lang="ar">العربية</a></nav></header>
 <main><section class="text"><h1>Contact us</h1>
 <p>Send us a message and we will reply by email.</p>
-<form action="https://formspree.io/f/YOUR_FORM_ID" method="post"><label>Name<input name="name" required></label><label>Email<input type="email" name="email" required></label>
-<label>Message<textarea name="message" rows="5" required></textarea></label><button class="btn" type="submit">Send</button></form>
+<form action="https://formspree.io/f/{FORM_ID}" class="fs-form" target="_top" method="POST"><div class="fs-field"><label class="fs-label" for="name">Name</label><input class="fs-input" id="name" name="name"></div>
+<div class="fs-field"><label class="fs-label" for="email">Email</label><input class="fs-input" id="email" name="email" type="email" required></div>
+<div class="fs-field"><label class="fs-label" for="message">Message</label><textarea class="fs-textarea" id="message" name="message"></textarea><p class="fs-description">We usually respond within 1–2 business days.</p></div>
+<div class="fs-button-group"><button class="fs-button" type="submit">Send</button></div></form>
 <p>Email: <a href="mailto:sudanese.yn@gmail.com">sudanese.yn@gmail.com</a></p></section></main><footer><p>&copy; <span id="y"></span> SYN</p><p>Sudanese Youth Network | الشبكة الشبابية السودانية</p><p class="social"><a href="privacy.html">Privacy</a></p><p class="social"><a href="https://www.facebook.com/SudaneseYN" rel="noopener">Facebook</a> | <a href="https://www.x.com/SudaneseYN" rel="noopener">X</a> | <a href="https://www.tiktok.com/SudaneseYN" rel="noopener">TikTok</a> | <a href="https://www.linkedin.com/company/SudaneseYN" rel="noopener">LinkedIn</a></p></footer>
 <script>document.getElementById("y").textContent=new Date().getFullYear()</script></body></html>

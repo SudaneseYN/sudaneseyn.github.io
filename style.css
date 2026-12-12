@@ -21,9 +21,14 @@ main{padding:0 clamp(1rem,5vw,4rem)}
 .note{color:var(--mute);font-size:.9rem;border-inline-start:4px solid var(--orange);padding-inline-start:.75rem}
 form{display:grid;gap:1rem;margin:1.5rem 0}label{display:grid;gap:.3rem;font-weight:600}
 input,textarea{font:inherit;padding:.65rem;border:2px solid var(--line);background:#fff;color:var(--ink)}
+.fs-form{display:grid;gap:1rem;margin:1.5rem 0}.fs-field{display:grid;gap:.3rem}.fs-label{font-weight:600}
+.fs-input,.fs-textarea{width:100%;font:inherit;padding:.65rem;border:2px solid var(--line);background:#fff;color:var(--ink)}
+.fs-textarea{min-height:8rem;resize:vertical}.fs-description{margin:0;color:var(--mute);font-size:.9rem}
+.fs-button{display:inline-block;background:var(--teal-d);color:#fff;border:2px solid var(--teal-d);padding:.7rem 1.4rem;font:600 1rem Archivo,sans-serif;cursor:pointer}
+.fs-button:hover{background:var(--orange);border-color:var(--orange);color:var(--ink)}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem;padding:1.5rem clamp(1rem,5vw,4rem);background:var(--teal-d);color:#fff;font-size:.9rem}
 footer p{margin:0}
-[dir=rtl] body,[dir=rtl] input,[dir=rtl] textarea,[dir=rtl] .btn{font-family:Tajawal,system-ui,sans-serif}
+[dir=rtl] body,[dir=rtl] input,[dir=rtl] textarea,[dir=rtl] .btn,[dir=rtl] .fs-button{font-family:Tajawal,system-ui,sans-serif}
 [dir=rtl] .hero h1{line-height:1.25;letter-spacing:0}
 nav .lang{border:2px solid var(--teal-d);padding:.1rem .7rem;font-weight:700}
 .pubs{margin-top:2.5rem;padding-top:1.5rem;border-top:6px solid var(--orange)}.pubs ul{padding-inline-start:1.2rem}.pubs li{margin-bottom:.8rem}
