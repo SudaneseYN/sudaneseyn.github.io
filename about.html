@@ -3,7 +3,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="/favicon.png?v=4"><link rel="icon" type="image/x-icon" href="/favicon.ico?v=4"><link rel="stylesheet" href="style.css"></head><body>
-<header><a class="logo" href="index.html"><img src="logo.png" alt="SYN logo"></a><nav><a href="index.html">الرئيسية</a><a href="about.html" aria-current="page">من نحن</a><a href="vision.html">الرؤية</a><a href="mission.html">الرسالة</a><a href="consultations.html">استشارات أجندة الشباب</a><a href="join.html">انضم إلينا</a><a href="login.html">دخول الأعضاء</a><a href="contact.html">اتصل بنا</a><a class="lang" href="en/about.html" hreflang="en" lang="en">English</a></nav></header>
+<header><a class="logo" href="index.html"><img src="logo.png" alt="SYN logo"></a><nav aria-label="التنقل الرئيسي">
+<details class="nav-dropdown"><summary>من نحن؟</summary><div class="dropdown-menu"><a href="about.html">من نحن</a><a href="vision.html">الرؤية</a><a href="mission.html">الرسالة</a></div></details>
+<details class="nav-dropdown"><summary>ماذا نفعل؟</summary><div class="dropdown-menu"><a href="consultations.html">استشارات أجندة الشباب</a><a href="index.html#publications">منشوراتنا</a><a href="about.html#chapters">أنشطة الفروع</a></div></details>
+<details class="nav-dropdown"><summary>تفاعل مع SYN</summary><div class="dropdown-menu"><a href="join.html">تطوع معنا</a><a href="contact.html#message">كن شريكًا</a><a href="login.html">دخول الأعضاء</a><a href="contact.html">اتصل بنا</a></div></details>
+<a class="lang" href="en/about.html" hreflang="en" lang="en">English</a>
+<button class="theme-toggle" type="button" data-theme-toggle data-label-dark="الوضع الداكن" data-label-light="الوضع الفاتح" aria-pressed="false">الوضع الداكن</button></nav></header>
 <main><section class="text"><h1>من نحن</h1>
 <p class="lead">الشبكة الشبابية السودانية لإنهاء الحرب والتأسيس للتحول المدني الديمقراطي (SYN).</p>
 <p>تأسست الشبكة عام 2023 عقب اندلاع الحرب في السودان في منتصف أبريل من العام نفسه. وهي كيان شبابي ديمقراطي قائم على التطوع، يقوده الشباب بالكامل، ويضم أكثر من 400 عضو و13 فرعًا داخل السودان وفي دول الجوار (انظر أدناه). يأتي أعضاؤها من مختلف أنحاء السودان ومن خلفيات عرقية وسياسية وثقافية واجتماعية واقتصادية متنوعة، ويشمل ذلك ممثلين عن المجتمع المدني ونشطاء حقوق الإنسان وصحفيين ومحامين.</p>
@@ -14,10 +19,10 @@
 <li>دعم الفروع، مثل فرع مصر الذي أسسه خمسة من الشباب والشابات السودانيين.</li></ul>
 <h2>قيمنا</h2>
 <p>وحدة السودان وسيادته، وسيادة حكم القانون، والدولة المدنية الديمقراطية، والمواطنة المتساوية، وشمول الشباب والنساء والفئات المهمشة، والإصلاح المؤسسي، والنظام الفيدرالي، والعدالة الانتقالية والمساءلة، والسياسة الخارجية المتوازنة.</p>
-<h2>فروعنا الثلاثة عشر</h2>
+<h2 id="chapters">فروعنا الثلاثة عشر</h2>
 <p><strong>خارج السودان (6):</strong> مصر، كينيا، أوغندا، إثيوبيا، جنوب السودان وتشاد.</p>
 <p><strong>داخل السودان (7 ولايات):</strong> ولاية البحر الأحمر، كسلا، نهر النيل، القضارف، شرق دارفور، شمال كردفان وجنوب كردفان.</p>
-<h2>التقدير</h2><p>نالت الشبكة تنويهًا خاصًا (إقليمي) في جائزة التعددية العالمية لعام 2025.</p><section class="pubs"><h2>منشوراتنا</h2><ul>
+<h2>التقدير</h2><p>نالت الشبكة تنويهًا خاصًا (إقليمي) في جائزة التعددية العالمية لعام 2025.</p><section class="pubs" id="publications"><h2>منشوراتنا</h2><ul>
 <li><strong>أجندة الشباب السوداني لإنهاء الحرب</strong> (مارس 2025): <a href="docs/Youth-Agenda-AR-March-2025.pdf">العربية</a> | <a href="docs/Youth-Agenda-EN-March-2025.pdf" lang="en">English</a></li>
 <li><strong>&ldquo;نحن مستقبل البلد دي&rdquo;</strong>، تقرير المشاورات الشبابية (فبراير 2025): <a href="docs/Consultation-Report-AR-2025.pdf">العربية</a> | <a href="docs/Consultation-Report-EN-2025.pdf" lang="en">English</a></li></ul></section></section></main><footer><p>&copy; <span id="y"></span> SYN</p><p>الشبكة الشبابية السودانية | Sudanese Youth Network</p><p class="social"><a href="privacy.html">الخصوصية</a></p><p class="social"><a href="https://www.facebook.com/SudaneseYN" rel="noopener">فيسبوك</a> | <a href="https://www.x.com/SudaneseYN" rel="noopener">إكس</a> | <a href="https://www.tiktok.com/SudaneseYN" rel="noopener">تيك توك</a> | <a href="https://www.linkedin.com/company/SudaneseYN" rel="noopener">لينكدإن</a></p></footer>
-<script>document.getElementById("y").textContent=new Date().getFullYear()</script></body></html>
+<script>document.getElementById("y").textContent=new Date().getFullYear()</script><script src="/site.js" defer></script></body></html>

@@ -3,11 +3,16 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="/favicon.png?v=4"><link rel="icon" type="image/x-icon" href="/favicon.ico?v=4"><link rel="stylesheet" href="../style.css"></head><body>
-<header><a class="logo" href="index.html"><img src="../logo.png" alt="SYN logo"></a><nav><a href="index.html">Home</a><a href="about.html">About</a><a href="vision.html">Vision</a><a href="mission.html">Mission</a><a href="consultations.html">Youth Agenda Consultations</a><a href="join.html">Join us</a><a href="login.html" aria-current="page">Members login</a><a href="contact.html">Contact us</a><a class="lang" href="../login.html" hreflang="ar" lang="ar">العربية</a></nav></header>
+<header><a class="logo" href="index.html"><img src="../logo.png" alt="SYN logo"></a><nav aria-label="Main navigation">
+<details class="nav-dropdown"><summary>Who we are?</summary><div class="dropdown-menu"><a href="about.html">About us</a><a href="vision.html">Vision</a><a href="mission.html">Mission</a></div></details>
+<details class="nav-dropdown"><summary>What We do?</summary><div class="dropdown-menu"><a href="consultations.html">Consultations</a><a href="index.html#publications">Publications</a><a href="about.html#chapters">Chapters activities</a></div></details>
+<details class="nav-dropdown"><summary>Engage with SYN</summary><div class="dropdown-menu"><a href="join.html">Volunteer</a><a href="contact.html#message">Become a partner</a><a href="login.html">Members login</a><a href="contact.html">Contact us</a></div></details>
+<a class="lang" href="../login.html" hreflang="ar" lang="ar">العربية</a>
+<button class="theme-toggle" type="button" data-theme-toggle data-label-dark="Dark mode" data-label-light="Light mode" aria-pressed="false">Dark mode</button></nav></header>
 <main><section class="text"><h1>Members login</h1>
 <p>The members area is not open yet. This site is hosted on GitHub Pages, which serves public files only, so it cannot check passwords safely. Members can request access through Contact us.</p>
 <form id="login" action="#" method="post"><label>Email<input type="email" name="email" required autocomplete="email"></label>
 <label>Password<input type="password" name="password" required autocomplete="current-password"></label>
 <button class="btn" type="submit">Sign in</button><p id="msg" role="status"></p></form>
 <script>document.getElementById("login").addEventListener("submit",function(e){e.preventDefault();document.getElementById("msg").textContent="Sign-in is not available yet. Use Contact us to request access."})</script></section></main><footer><p>&copy; <span id="y"></span> SYN</p><p>Sudanese Youth Network | الشبكة الشبابية السودانية</p><p class="social"><a href="privacy.html">Privacy</a></p><p class="social"><a href="https://www.facebook.com/SudaneseYN" rel="noopener">Facebook</a> | <a href="https://www.x.com/SudaneseYN" rel="noopener">X</a> | <a href="https://www.tiktok.com/SudaneseYN" rel="noopener">TikTok</a> | <a href="https://www.linkedin.com/company/SudaneseYN" rel="noopener">LinkedIn</a></p></footer>
-<script>document.getElementById("y").textContent=new Date().getFullYear()</script></body></html>
+<script>document.getElementById("y").textContent=new Date().getFullYear()</script><script src="/site.js" defer></script></body></html>
