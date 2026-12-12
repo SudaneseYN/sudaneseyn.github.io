@@ -61,4 +61,56 @@
       });
     }
   });
+
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const revealTargets = document.querySelectorAll(
+    "main > section, main .grid article, main .text > h1, main .text > h2, main .text > p, main .text > ul, main .text > form, main .text > .embed"
+  );
+  if ("IntersectionObserver" in window && !reducedMotion.matches) {
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -5% 0px" });
+
+    revealTargets.forEach((element, index) => {
+      element.classList.add("scroll-reveal");
+      element.style.setProperty("--reveal-delay", `${(index % 4) * 65}ms`);
+      revealObserver.observe(element);
+    });
+  }
+
+  const progress = document.createElement("div");
+  progress.className = "scroll-progress";
+  progress.setAttribute("aria-hidden", "true");
+  document.body.append(progress);
+
+  const backToTop = document.createElement("button");
+  backToTop.className = "back-to-top";
+  backToTop.type = "button";
+  backToTop.setAttribute("aria-label", root.lang === "ar" ? "العودة إلى الأعلى" : "Back to top");
+  backToTop.title = backToTop.getAttribute("aria-label");
+  backToTop.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 14 7-7 7 7M12 7v12"/></svg>';
+  document.body.append(backToTop);
+
+  let scrollFrame = 0;
+  const updateScrollControls = () => {
+    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+    const ratio = scrollable > 0 ? Math.min(window.scrollY / scrollable, 1) : 0;
+    progress.style.transform = `scaleX(${ratio})`;
+    backToTop.classList.toggle("is-visible", window.scrollY > 560);
+    scrollFrame = 0;
+  };
+  window.addEventListener("scroll", () => {
+    if (!scrollFrame) scrollFrame = window.requestAnimationFrame(updateScrollControls);
+  }, { passive: true });
+  window.addEventListener("resize", updateScrollControls);
+  updateScrollControls();
+
+  backToTop.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: reducedMotion.matches ? "auto" : "smooth" });
+  });
 })();
