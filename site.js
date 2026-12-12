@@ -43,7 +43,6 @@
     const url = new URL(link.href, location.href);
     if (!url.hash && url.pathname === location.pathname) {
       link.setAttribute("aria-current", "page");
-      link.closest("details")?.querySelector("summary")?.setAttribute("aria-current", "page");
     }
   });
 

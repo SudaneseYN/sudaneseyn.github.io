@@ -45,15 +45,22 @@ nav .lang{display:inline-flex;align-items:center;justify-content:center;width:2.
 nav .lang span{display:none}
 nav .lang:hover{background:var(--paper);border-color:var(--teal);transform:translateY(-2px)}
 .language-icon{width:1.15rem;height:1.15rem;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.nav-dropdown{position:relative}
-.nav-dropdown summary{display:flex;align-items:center;cursor:pointer;list-style:none;color:var(--ink);font-weight:600;padding:.48rem .85rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);transition:background .2s ease,border-color .2s ease,color .2s ease,transform .2s ease}
-.nav-dropdown summary::-webkit-details-marker{display:none}
-.nav-dropdown summary::marker{content:""}
-.nav-dropdown summary:hover,.nav-dropdown[open] summary{color:var(--link);background:var(--paper);border-color:var(--teal);transform:translateY(-1px)}
-.nav-dropdown summary:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
-.dropdown-menu{position:absolute;z-index:50;inset-block-start:calc(100% + .4rem);inset-inline-start:0;min-width:14rem;padding:.45rem;background:var(--surface);border:1px solid var(--line);border-radius:.8rem;box-shadow:var(--shadow)}
-.dropdown-menu a{display:block;padding:.6rem .75rem;border:0;border-radius:.45rem;color:var(--ink);text-decoration:none;white-space:nowrap;transition:background .18s ease,color .18s ease}
-.dropdown-menu a:hover,.dropdown-menu a[aria-current]{background:var(--paper);color:var(--link)}
+.site-menu{position:relative}
+.menu-toggle{display:inline-flex;align-items:center;gap:.6rem;padding:.35rem .2rem;border:0;border-radius:.5rem;background:transparent;color:var(--ink);font:inherit;font-weight:700;cursor:pointer;list-style:none;transition:color .2s ease}
+.menu-toggle::-webkit-details-marker{display:none}
+.menu-toggle::marker{content:""}
+.menu-toggle:hover,.site-menu[open]>.menu-toggle{color:var(--link)}
+.menu-toggle:focus-visible{outline:3px solid var(--teal);outline-offset:4px}
+.menu-toggle-icon{display:grid;width:1.3rem;gap:.25rem}
+.menu-toggle-icon span{display:block;height:2px;border-radius:2px;background:currentColor;transition:transform .2s ease,opacity .2s ease}
+.site-menu[open] .menu-toggle-icon span:first-child{transform:translateY(.375rem) rotate(45deg)}
+.site-menu[open] .menu-toggle-icon span:nth-child(2){opacity:0}
+.site-menu[open] .menu-toggle-icon span:last-child{transform:translateY(-.375rem) rotate(-45deg)}
+.site-menu-panel{position:absolute;top:calc(100% + .9rem);left:50%;z-index:80;width:min(92vw,58rem);padding:1.35rem;transform:translateX(-50%);border:1px solid var(--line);border-radius:1rem;background:var(--surface);box-shadow:0 12px 30px color-mix(in srgb,var(--teal-d) 18%,transparent)}
+.menu-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+.menu-group h2{margin:0 0 .65rem;color:var(--heading);font-size:1.05rem}
+.menu-group a{display:block;padding:.5rem .6rem;border-radius:.5rem;color:var(--ink);text-decoration:none;transition:background .18s ease,color .18s ease}
+.menu-group a:hover,.menu-group a[aria-current]{background:var(--paper);color:var(--link)}
 .theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:2.6rem;height:2.6rem;padding:.55rem;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--ink);cursor:pointer;transition:background .2s ease,border-color .2s ease,color .2s ease,transform .2s ease}
 .theme-toggle:hover{border-color:var(--orange);color:var(--link);transform:rotate(-8deg)}
 .theme-toggle svg{width:1.2rem;height:1.2rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -114,8 +121,9 @@ footer{align-items:center;gap:1rem 1.5rem;border-top:5px solid var(--orange)}
   header .logo img{height:60px}
   .logo img[src$="logo-ar.png"],.logo img[src$="logo-en.png"]{height:50px}
   nav{width:100%;justify-content:center;gap:.2rem .5rem}
-  .nav-dropdown summary{padding:.38rem .65rem}
-  .dropdown-menu{min-width:12rem}
+  .site-menu-panel{top:calc(100% + .7rem);max-height:calc(100dvh - 9rem);overflow-y:auto}
+  .menu-groups{grid-template-columns:1fr;gap:.7rem}
+  .menu-group h2{margin-bottom:.25rem}
   main[data-page="home"]>.hero{grid-template-columns:1fr;padding-block:3.5rem}
   main:not([data-page="home"]) .text>h1:first-child{min-height:15rem}
   footer{justify-content:flex-start}
