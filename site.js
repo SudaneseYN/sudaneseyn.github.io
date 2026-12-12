@@ -12,6 +12,9 @@
 
   const applyTheme = (theme) => {
     root.dataset.theme = theme;
+    document.querySelectorAll(".twitter-timeline").forEach((timeline) => {
+      timeline.dataset.theme = theme;
+    });
     document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
       const dark = theme === "dark";
       button.setAttribute("aria-pressed", String(dark));
@@ -46,6 +49,24 @@
     }
   });
 
+  document.querySelectorAll("nav .menu-group").forEach((group) => {
+    group.addEventListener("toggle", () => {
+      if (!group.open) return;
+      group.closest(".menu-groups").querySelectorAll(".menu-group[open]").forEach((sibling) => {
+        if (sibling !== group) sibling.open = false;
+      });
+    });
+  });
+
+  document.querySelectorAll("nav .site-menu").forEach((menu) => {
+    menu.addEventListener("toggle", () => {
+      if (menu.open) return;
+      menu.querySelectorAll(".menu-group[open]").forEach((group) => {
+        group.open = false;
+      });
+    });
+  });
+
   document.addEventListener("click", (event) => {
     document.querySelectorAll("nav details[open]").forEach((dropdown) => {
       if (!dropdown.contains(event.target)) dropdown.open = false;
@@ -54,10 +75,18 @@
 
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape") {
-      document.querySelectorAll("nav details[open]").forEach((dropdown) => {
-        dropdown.open = false;
-        dropdown.querySelector("summary").focus();
-      });
+      const openGroup = document.querySelector("nav .site-menu .menu-group[open]");
+      if (openGroup) {
+        openGroup.open = false;
+        openGroup.querySelector("summary").focus();
+        return;
+      }
+
+      const openMenu = document.querySelector("nav .site-menu[open]");
+      if (openMenu) {
+        openMenu.open = false;
+        openMenu.querySelector("summary").focus();
+      }
     }
   });
 
