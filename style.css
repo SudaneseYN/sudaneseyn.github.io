@@ -45,7 +45,6 @@ nav .lang{display:inline-flex;align-items:center;justify-content:center;width:2.
 nav .lang span{display:none}
 nav .lang:hover{background:var(--paper);border-color:var(--teal);transform:translateY(-2px)}
 .language-icon{width:1.15rem;height:1.15rem;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.site-menu{position:relative}
 .menu-toggle{display:inline-flex;align-items:center;gap:.6rem;padding:.35rem .2rem;border:0;border-radius:.5rem;background:transparent;color:var(--ink);font:inherit;font-weight:700;cursor:pointer;list-style:none;transition:color .2s ease}
 .menu-toggle::-webkit-details-marker{display:none}
 .menu-toggle::marker{content:""}
@@ -56,7 +55,7 @@ nav .lang:hover{background:var(--paper);border-color:var(--teal);transform:trans
 .site-menu[open] .menu-toggle-icon span:first-child{transform:translateY(.375rem) rotate(45deg)}
 .site-menu[open] .menu-toggle-icon span:nth-child(2){opacity:0}
 .site-menu[open] .menu-toggle-icon span:last-child{transform:translateY(-.375rem) rotate(-45deg)}
-.site-menu-panel{position:absolute;top:calc(100% + .9rem);left:50%;z-index:80;width:min(92vw,58rem);padding:1.35rem;transform:translateX(-50%);border:1px solid var(--line);border-radius:1rem;background:var(--surface);box-shadow:0 12px 30px color-mix(in srgb,var(--teal-d) 18%,transparent)}
+.site-menu-panel{position:absolute;top:calc(100% + .5rem);left:50%;z-index:80;width:min(92vw,58rem);padding:1.35rem;transform:translateX(-50%);border:1px solid var(--line);border-radius:1rem;background:var(--surface);box-shadow:0 12px 30px color-mix(in srgb,var(--teal-d) 18%,transparent)}
 .menu-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
 .menu-group h2{margin:0 0 .65rem;color:var(--heading);font-size:1.05rem}
 .menu-group a{display:block;padding:.5rem .6rem;border-radius:.5rem;color:var(--ink);text-decoration:none;transition:background .18s ease,color .18s ease}
@@ -121,7 +120,7 @@ footer{align-items:center;gap:1rem 1.5rem;border-top:5px solid var(--orange)}
   header .logo img{height:60px}
   .logo img[src$="logo-ar.png"],.logo img[src$="logo-en.png"]{height:50px}
   nav{width:100%;justify-content:center;gap:.2rem .5rem}
-  .site-menu-panel{top:calc(100% + .7rem);max-height:calc(100dvh - 9rem);overflow-y:auto}
+  .site-menu-panel{top:calc(100% + .5rem);max-height:calc(100dvh - 9rem);overflow-y:auto}
   .menu-groups{grid-template-columns:1fr;gap:.7rem}
   .menu-group h2{margin-bottom:.25rem}
   main[data-page="home"]>.hero{grid-template-columns:1fr;padding-block:3.5rem}
