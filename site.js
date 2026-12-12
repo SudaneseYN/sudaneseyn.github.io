@@ -15,7 +15,9 @@
     document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
       const dark = theme === "dark";
       button.setAttribute("aria-pressed", String(dark));
-      button.textContent = dark ? button.dataset.labelLight : button.dataset.labelDark;
+      const label = dark ? button.dataset.labelLight : button.dataset.labelDark;
+      button.setAttribute("aria-label", label);
+      button.setAttribute("title", label);
     });
   };
 
