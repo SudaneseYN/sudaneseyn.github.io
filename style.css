@@ -137,6 +137,8 @@ main:not([data-page="home"]) .text{padding-top:clamp(1rem,2.5vw,1.5rem)}
 main:not([data-page="home"]) .text>h1:first-child{display:flex;align-items:flex-end;min-height:clamp(15rem,32vw,24rem);margin:0 0 2rem;padding:clamp(1.5rem,5vw,3rem);border:0;border-top:6px solid var(--orange);border-radius:1.1rem;color:#fff;background:linear-gradient(135deg,#102223,#1d5654);box-shadow:0 0 24px color-mix(in srgb,var(--orange) 34%,transparent),var(--shadow)}
 main:not([data-page="home"]) .text>h1:first-child{position:relative;isolation:isolate;overflow:hidden}
 main:not([data-page="home"]) .text>h1:first-child::before{position:absolute;inset:0;z-index:-1;background:url("images/revolution-sit-in.jpg") center 48%/cover;content:"";opacity:.34;mix-blend-mode:screen;pointer-events:none}
+main[data-page="mission"] .text>h1:first-child::before{background-image:url("images/sudanese-women-in-protests.jpg")}
+main[data-page="vision"] .text>h1:first-child::before{background-image:url("images/freedom-train.jpg")}
 .image-credit{margin:-1.35rem 0 1.5rem;color:var(--mute);font-size:.84rem;line-height:1.55}
 .image-credit a{color:var(--link)}
 .text>h2{margin-block:2rem .55rem;padding-inline-start:.85rem;border-inline-start:4px solid var(--orange);color:var(--heading)}
