@@ -67,6 +67,32 @@
     facebookFeedCards.forEach((card) => facebookFeedObserver.observe(card));
   }
 
+  const xPostFeeds = document.querySelectorAll(".media-feed-x .x-posts");
+  if ("ResizeObserver" in window && "MutationObserver" in window && CSS.supports("zoom", "1.5")) {
+    const fitXPosts = (feed) => {
+      const availableWidth = feed.clientWidth;
+      feed.querySelectorAll(".twitter-tweet-rendered").forEach((post) => {
+        if (availableWidth > 550) {
+          post.style.zoom = String(availableWidth / 550);
+        } else {
+          post.style.removeProperty("zoom");
+        }
+      });
+    };
+
+    const xPostResizeObserver = new ResizeObserver((entries) => {
+      entries.forEach(({ target }) => fitXPosts(target));
+    });
+    const xPostMutationObserver = new MutationObserver((entries) => {
+      entries.forEach(({ target }) => fitXPosts(target));
+    });
+    xPostFeeds.forEach((feed) => {
+      xPostResizeObserver.observe(feed);
+      xPostMutationObserver.observe(feed, { childList: true });
+      fitXPosts(feed);
+    });
+  }
+
   document.querySelectorAll("nav a[href]").forEach((link) => {
     const url = new URL(link.href, location.href);
     if (!url.hash && url.pathname === location.pathname) {
