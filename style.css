@@ -133,6 +133,7 @@ main[data-page="home"]>.media-section{margin-block:0 2.5rem;margin-inline:clamp(
 .media-page-section{margin-block:0 2rem;padding:clamp(1.2rem,4vw,2.4rem);border:1px solid var(--line);border-top:6px solid var(--orange);border-radius:1rem;background:var(--surface);box-shadow:0 -3px 14px color-mix(in srgb,var(--orange) 28%,transparent),var(--shadow)}
 .media-page-section .media-feed{width:100%}
 .media-more{margin:1.25rem 0 0}
+main:not([data-page="home"]) .text{padding-top:0}
 main[data-page="home"] .pubs{margin-bottom:3rem;padding:clamp(1.2rem,4vw,2.4rem);border:1px solid var(--line);border-top:6px solid var(--orange);border-radius:1rem;background:var(--surface)}
 main:not([data-page="home"]) .text>h1:first-child{display:flex;align-items:flex-end;min-height:clamp(15rem,32vw,24rem);margin:0 0 2rem;padding:clamp(1.5rem,5vw,3rem);border:0;border-top:6px solid var(--orange);border-radius:1.1rem;color:#fff;background:linear-gradient(135deg,#102223,#1d5654);box-shadow:0 0 24px color-mix(in srgb,var(--orange) 34%,transparent),var(--shadow)}
 main:not([data-page="home"]) .text>h1:first-child{position:relative;isolation:isolate;overflow:hidden}
