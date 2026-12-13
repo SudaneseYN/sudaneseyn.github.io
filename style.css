@@ -38,6 +38,7 @@ footer .social a{color:#fff;margin-inline:.15rem}footer p{margin:.1rem 0}
 html{scroll-behavior:smooth;scroll-padding-top:6rem}
 body{overflow-x:hidden;background-image:radial-gradient(var(--line) .7px,transparent .7px);background-size:22px 22px}
 header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 9px 26px color-mix(in srgb,var(--teal-d) 16%,transparent)}
+.english-header{padding-block-start:1rem}
 header .logo img{height:74px}
 .logo img[src$="logo-ar.png"],.logo img[src$="logo-en.png"]{height:56px}
 nav .lang{display:inline-flex;align-items:center;justify-content:center;width:2.6rem;height:2.6rem;padding:0;border:0;border-radius:0;background:transparent;color:var(--ink);text-decoration:none;transition:color .2s ease}
