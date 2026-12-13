@@ -38,7 +38,6 @@ footer .social a{color:#fff;margin-inline:.15rem}footer p{margin:.1rem 0}
 html{scroll-behavior:smooth;scroll-padding-top:6rem}
 body{overflow-x:hidden;background-image:radial-gradient(var(--line) .7px,transparent .7px);background-size:22px 22px}
 header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 9px 26px color-mix(in srgb,var(--teal-d) 16%,transparent)}
-.english-header{padding-block-start:1rem}
 header .logo img{height:74px}
 .logo img[src$="logo-ar.png"],.logo img[src$="logo-en.png"]{height:56px}
 nav .lang{display:inline-flex;align-items:center;justify-content:center;width:2.6rem;height:2.6rem;padding:0;border:0;border-radius:0;background:transparent;color:var(--ink);text-decoration:none;transition:color .2s ease}
@@ -133,8 +132,8 @@ main[data-page="home"]>.media-section{margin-block:0 2.5rem;margin-inline:clamp(
 .media-page-section{margin-block:0 2rem;padding:clamp(1.2rem,4vw,2.4rem);border:1px solid var(--line);border-top:6px solid var(--orange);border-radius:1rem;background:var(--surface);box-shadow:0 -3px 14px color-mix(in srgb,var(--orange) 28%,transparent),var(--shadow)}
 .media-page-section .media-feed{width:100%}
 .media-more{margin:1.25rem 0 0}
-main:not([data-page="home"]) .text{padding-top:0}
 main[data-page="home"] .pubs{margin-bottom:3rem;padding:clamp(1.2rem,4vw,2.4rem);border:1px solid var(--line);border-top:6px solid var(--orange);border-radius:1rem;background:var(--surface)}
+main:not([data-page="home"]) .text{padding-top:clamp(1rem,2.5vw,1.5rem)}
 main:not([data-page="home"]) .text>h1:first-child{display:flex;align-items:flex-end;min-height:clamp(15rem,32vw,24rem);margin:0 0 2rem;padding:clamp(1.5rem,5vw,3rem);border:0;border-top:6px solid var(--orange);border-radius:1.1rem;color:#fff;background:linear-gradient(135deg,#102223,#1d5654);box-shadow:0 0 24px color-mix(in srgb,var(--orange) 34%,transparent),var(--shadow)}
 main:not([data-page="home"]) .text>h1:first-child{position:relative;isolation:isolate;overflow:hidden}
 main:not([data-page="home"]) .text>h1:first-child::before{position:absolute;inset:0;z-index:-1;background:url("images/revolution-sit-in.jpg") center 48%/cover;content:"";opacity:.34;mix-blend-mode:screen;pointer-events:none}
