@@ -40,6 +40,14 @@ body{overflow-x:hidden;background-image:radial-gradient(var(--line) .7px,transpa
 header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 9px 26px color-mix(in srgb,var(--teal-d) 16%,transparent)}
 header .logo img{height:74px}
 .logo img[src$="logo-ar.png"],.logo img[src$="logo-en.png"]{height:56px}
+.english-header .logo img{height:56px}
+.english-header .logo .logo-dark{display:none}
+:root[data-theme="dark"] .english-header .logo .logo-light{display:none}
+:root[data-theme="dark"] .english-header .logo .logo-dark{display:block}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme]) .english-header .logo .logo-light{display:none}
+  :root:not([data-theme]) .english-header .logo .logo-dark{display:block}
+}
 nav .lang{display:inline-flex;align-items:center;justify-content:center;width:2.6rem;height:2.6rem;padding:0;border:0;border-radius:0;background:transparent;color:var(--ink);text-decoration:none;transition:color .2s ease}
 nav .lang span{display:none}
 nav .lang:hover{background:transparent;color:var(--orange);transform:none}
@@ -168,6 +176,7 @@ footer{align-items:center;gap:1rem 1.5rem;border-top:5px solid var(--orange)}
   header{flex-wrap:nowrap;justify-content:space-between;gap:.4rem;padding-inline:clamp(.65rem,3vw,1.25rem);padding-block:.45rem}
   header .logo{flex:0 1 auto;min-width:0}
   header .logo img,.logo img[src$="logo-ar.png"],.logo img[src$="logo-en.png"]{height:clamp(29px,9vw,38px);max-width:100%}
+  .english-header .logo img{height:clamp(29px,9vw,38px);max-width:100%}
   nav{width:auto;flex:0 0 auto;justify-content:center;gap:.2rem}
   .site-menu-panel{top:calc(100% + .5rem);max-height:calc(100dvh - 9rem);overflow-y:auto}
   .menu-groups{grid-template-columns:1fr;gap:.35rem}
