@@ -12,8 +12,8 @@
 
   const applyTheme = (theme) => {
     root.dataset.theme = theme;
-    document.querySelectorAll(".twitter-timeline").forEach((timeline) => {
-      timeline.dataset.theme = theme;
+    document.querySelectorAll(".twitter-timeline, .twitter-tweet").forEach((embed) => {
+      embed.dataset.theme = theme;
     });
     document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
       const dark = theme === "dark";
