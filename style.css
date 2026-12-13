@@ -105,6 +105,7 @@ main[data-page="home"]>.media-section{margin-block:0 2.5rem;margin-inline:clamp(
 .media-intro h2{margin:0 0 .35rem;color:var(--heading);font-size:clamp(1.5rem,3vw,2rem)}
 .media-intro p{margin:0;color:var(--mute)}
 .media-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:1.25rem}
+.media-facebook-grid{grid-template-columns:minmax(0,1fr)}
 .media-feed{min-width:0;overflow:hidden;padding:1rem;border-radius:.85rem;background:var(--paper);box-shadow:var(--shadow)}
 .media-feed h3{margin:0 0 .75rem;color:var(--heading);font-size:1.1rem}
 .media-feed-facebook iframe{display:block;width:100%;height:44rem;max-width:100%;border:0;border-radius:.6rem;background:var(--surface)}
@@ -119,9 +120,6 @@ main[data-page="home"]>.media-section{margin-block:0 2.5rem;margin-inline:clamp(
 main[data-page="home"]>.press-statements{margin-block:0 2.5rem;padding:clamp(1.2rem,4vw,2.4rem);border:1px solid var(--line);border-top:6px solid var(--orange);border-radius:1rem;background:var(--surface);box-shadow:0 -3px 14px color-mix(in srgb,var(--orange) 28%,transparent),var(--shadow)}
 .press-list{margin:0;padding-inline-start:1.2rem}
 .press-list li{margin-bottom:.8rem}
-.press-archive-card{padding:1.2rem;border-inline-start:4px solid var(--orange);border-radius:.5rem;background:var(--paper)}
-.press-archive-card h3{margin:0 0 .4rem;color:var(--heading)}
-.press-archive-card p{margin:0 0 .85rem;color:var(--mute)}
 main[data-page="home"] .pubs{margin-bottom:3rem;padding:clamp(1.2rem,4vw,2.4rem);border:1px solid var(--line);border-top:6px solid var(--orange);border-radius:1rem;background:var(--surface)}
 main:not([data-page="home"]) .text>h1:first-child{display:flex;align-items:flex-end;min-height:clamp(15rem,32vw,24rem);margin:0 0 2rem;padding:clamp(1.5rem,5vw,3rem);border-radius:1.1rem;color:#fff;background:linear-gradient(135deg,#102223,#1d5654);box-shadow:var(--shadow)}
 .text>h2{margin-block:2rem .55rem;padding-inline-start:.85rem;border-inline-start:4px solid var(--orange);color:var(--heading)}
