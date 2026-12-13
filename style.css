@@ -166,6 +166,7 @@ footer{align-items:center;gap:1rem 1.5rem;border-top:5px solid var(--orange)}
   .media-feed-facebook iframe{height:40rem}
   main[data-page="home"]>.hero{grid-template-columns:1fr;padding-block:3.5rem}
   main[data-page="home"] .hero img{width:min(90vw,26rem);max-width:26rem}
+  [dir="ltr"] main[data-page="home"] .hero h1 em{white-space:normal}
   main:not([data-page="home"]) .text>h1:first-child{min-height:15rem}
   footer{justify-content:flex-start;gap:.75rem 1rem}
   footer .social-icons{flex-wrap:wrap}
