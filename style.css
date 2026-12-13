@@ -105,7 +105,7 @@ main[data-page="home"] .hero h1{font-size:clamp(2.6rem,6.6vw,5.6rem);line-height
 main[data-page="home"] .hero h1 em{display:inline-block;white-space:nowrap;vertical-align:baseline;padding:0 .18em;margin-inline:.06em;background:var(--orange);color:var(--accent-ink);border-radius:.08em}
 main[data-page="home"] .hero .lead{max-width:40rem;color:var(--ink);font-size:clamp(1.1rem,2vw,1.35rem)}
 main[data-page="home"] .hero .btn{border-radius:999px}
-main[data-page="home"] .hero img{display:block;width:min(100%,20rem);max-width:20rem;height:auto;object-fit:contain;justify-self:center;margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;filter:drop-shadow(0 10px 14px color-mix(in srgb,var(--teal-d) 26%,transparent));transform:none}
+main[data-page="home"] .hero img{display:block;width:min(100%,15rem);max-width:15rem;height:auto;object-fit:contain;justify-self:center;margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;filter:drop-shadow(0 10px 14px color-mix(in srgb,var(--teal-d) 26%,transparent));transform:none}
 main[data-page="home"]>.grid{gap:1.2rem;padding-block:clamp(2rem,5vw,4rem)}
 main[data-page="home"] .grid article{min-height:14rem;padding:1.5rem;border:1px solid var(--line);border-top:6px solid var(--teal);border-radius:1rem;background:linear-gradient(145deg,color-mix(in srgb,var(--teal) 14%,var(--surface)),var(--surface) 60%);box-shadow:0 -3px 12px color-mix(in srgb,var(--teal) 32%,transparent),var(--shadow);transition:transform .28s ease,box-shadow .28s ease}
 main[data-page="home"] .grid article:hover{transform:translateY(-5px);box-shadow:0 -3px 12px color-mix(in srgb,var(--teal) 32%,transparent),0 18px 45px rgb(0 0 0 / 16%)}
@@ -163,6 +163,7 @@ footer{align-items:center;gap:1rem 1.5rem;border-top:5px solid var(--orange)}
   .media-grid{grid-template-columns:1fr}
   .media-feed-facebook iframe{height:40rem}
   main[data-page="home"]>.hero{grid-template-columns:1fr;padding-block:3.5rem}
+  main[data-page="home"] .hero img{width:min(70vw,13rem);max-width:13rem}
   main:not([data-page="home"]) .text>h1:first-child{min-height:15rem}
   footer{justify-content:flex-start}
 }
