@@ -55,8 +55,8 @@ nav .lang:hover{background:var(--paper);border-color:var(--teal);transform:trans
 .site-menu[open] .menu-toggle-icon span:first-child{transform:translateY(.375rem) rotate(45deg)}
 .site-menu[open] .menu-toggle-icon span:nth-child(2){opacity:0}
 .site-menu[open] .menu-toggle-icon span:last-child{transform:translateY(-.375rem) rotate(-45deg)}
-.site-menu-panel{position:absolute;top:calc(100% + .5rem);left:50%;z-index:80;width:min(92vw,58rem);padding:1.35rem;transform:translateX(-50%);border:0;border-radius:1rem;background:color-mix(in srgb,var(--surface) 76%,transparent);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:0 12px 30px color-mix(in srgb,var(--teal-d) 18%,transparent);animation:menu-panel-in .2s ease-out both}
-.menu-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+.site-menu-panel{position:absolute;top:calc(100% + .5rem);left:50%;z-index:80;width:min(92vw,30rem);padding:1.35rem;transform:translateX(-50%);border:0;border-radius:1rem;background:color-mix(in srgb,var(--surface) 76%,transparent);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:0 12px 30px color-mix(in srgb,var(--teal-d) 18%,transparent);animation:menu-panel-in .2s ease-out both}
+.menu-groups{display:grid;grid-template-columns:1fr;gap:.35rem}
 .menu-group{min-width:0}
 .menu-group>summary{display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.45rem .6rem;border-radius:.6rem;color:var(--heading);font-weight:700;cursor:pointer;list-style:none;transition:background .18s ease,color .18s ease}
 .menu-group>summary::-webkit-details-marker{display:none}
