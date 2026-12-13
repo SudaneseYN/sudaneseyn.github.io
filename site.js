@@ -42,6 +42,31 @@
     if (!savedTheme) applyTheme(event.matches ? "dark" : "light");
   });
 
+  const facebookFeedCards = document.querySelectorAll(".media-feed-facebook");
+  if ("ResizeObserver" in window && CSS.supports("zoom", "1.5")) {
+    const fitFacebookFeed = (card) => {
+      const iframe = card.querySelector("iframe");
+      if (!iframe) return;
+
+      const styles = getComputedStyle(card);
+      const availableWidth = card.clientWidth - parseFloat(styles.paddingLeft) - parseFloat(styles.paddingRight);
+      if (availableWidth > 500) {
+        iframe.style.width = "500px";
+        iframe.style.height = "700px";
+        iframe.style.zoom = String(availableWidth / 500);
+      } else {
+        iframe.style.removeProperty("width");
+        iframe.style.removeProperty("height");
+        iframe.style.removeProperty("zoom");
+      }
+    };
+
+    const facebookFeedObserver = new ResizeObserver((entries) => {
+      entries.forEach(({ target }) => fitFacebookFeed(target));
+    });
+    facebookFeedCards.forEach((card) => facebookFeedObserver.observe(card));
+  }
+
   document.querySelectorAll("nav a[href]").forEach((link) => {
     const url = new URL(link.href, location.href);
     if (!url.hash && url.pathname === location.pathname) {
