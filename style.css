@@ -8,7 +8,9 @@ header{display:flex;flex-wrap:wrap;gap:.5rem 2rem;align-items:center;justify-con
 nav{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.25rem}nav a{color:var(--ink);text-decoration:none;font-weight:600;padding:.25rem 0;border-bottom:3px solid transparent}
 nav a:hover,nav a[aria-current]{border-color:var(--orange)}
 a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
-main{padding:0 clamp(1rem,5vw,4rem);box-shadow:inset 12px 0 24px -20px color-mix(in srgb,var(--teal) 55%,transparent),inset -12px 0 24px -20px color-mix(in srgb,var(--teal) 55%,transparent),inset 0 18px 24px -20px color-mix(in srgb,var(--teal) 55%,transparent)}
+main{padding:0 clamp(1rem,5vw,4rem) 1rem;box-shadow:inset 12px 0 24px -20px color-mix(in srgb,var(--teal) 55%,transparent),inset -12px 0 24px -20px color-mix(in srgb,var(--teal) 55%,transparent),inset 0 18px 24px -20px color-mix(in srgb,var(--teal) 55%,transparent)}
+main>:last-child{margin-bottom:0}
+main>.text:last-child{padding-bottom:0}
 .hero{position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:2rem;align-items:center;padding:clamp(2rem,6vw,4rem) 0;border-bottom:0}
 .hero::after{position:absolute;inset-inline:0;bottom:0;height:6px;background:var(--teal);box-shadow:0 -10px 32px color-mix(in srgb,var(--teal) 45%,transparent);content:"";pointer-events:none}
 .hero h1{font-weight:900;font-size:clamp(2.2rem,6vw,4.2rem);line-height:1;margin:0 0 1.25rem;letter-spacing:-.02em;color:var(--teal-d)}
@@ -138,6 +140,7 @@ main[data-page="home"]>.media-section{margin-block:0 2.5rem;margin-inline:0;padd
 .home-x-section .media-feed-x{width:min(100%,34.375rem);margin-inline:auto}
 .media-more{margin:1.25rem 0 0}
 main[data-page="home"] .pubs{margin-bottom:3rem;padding:clamp(1.2rem,4vw,2.4rem);border:1px solid var(--line);border-top:6px solid var(--orange);border-radius:1rem;background:var(--surface);box-shadow:0 -3px 14px color-mix(in srgb,var(--orange) 28%,transparent),var(--shadow)}
+main[data-page="home"]>.pubs:last-child{margin-bottom:0}
 main:not([data-page="home"]) .text{padding-top:clamp(1rem,2.5vw,1.5rem)}
 main:not([data-page="home"]) .text>h1:first-child{display:flex;align-items:flex-end;min-height:clamp(15rem,32vw,24rem);margin:0 0 2rem;padding:clamp(1.5rem,5vw,3rem);border:0;border-top:6px solid var(--orange);border-radius:1.1rem;color:#fff;background:linear-gradient(135deg,#102223,#1d5654);box-shadow:0 0 24px color-mix(in srgb,var(--orange) 34%,transparent),var(--shadow)}
 main:not([data-page="home"]) .text>h1:first-child{position:relative;isolation:isolate;overflow:hidden}
