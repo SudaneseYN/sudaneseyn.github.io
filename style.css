@@ -150,6 +150,8 @@ main[data-page="mission"] .text>h1:first-child::before{background-image:url("ima
 main[data-page="vision"] .text>h1:first-child::before{background-image:url("images/freedom-train.jpg")}
 main[data-page="consultations"] .text>h1:first-child{min-height:clamp(11rem,22vw,15rem);font-size:clamp(1.75rem,4vw,3rem)}
 main[data-page="projects-campaigns"] .text>h1:first-child{min-height:clamp(11rem,22vw,15rem);justify-content:space-between;align-items:center;gap:1rem;padding-inline:clamp(1rem,3vw,2.5rem);font-size:clamp(1.75rem,4vw,3rem)}
+main[data-page="projects-campaigns"]>.text.wide{padding-bottom:1rem}
+main[data-page="projects-campaigns"]>.project-grid{padding-top:1rem}
 .image-credit{margin:-1.35rem 0 1.5rem;color:var(--mute);font-size:.84rem;line-height:1.55}
 .image-credit a{color:var(--link)}
 .text>h2{margin-block:2rem .55rem;padding-inline-start:.85rem;border-inline-start:4px solid var(--orange);color:var(--heading)}
