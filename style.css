@@ -8,7 +8,7 @@ header{display:flex;flex-wrap:wrap;gap:.5rem 2rem;align-items:center;justify-con
 nav{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.25rem}nav a{color:var(--ink);text-decoration:none;font-weight:600;padding:.25rem 0;border-bottom:3px solid transparent}
 nav a:hover,nav a[aria-current]{border-color:var(--orange)}
 a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
-main{padding:0 clamp(1rem,5vw,4rem) 1rem;box-shadow:inset 12px 0 24px -20px color-mix(in srgb,var(--teal) 55%,transparent),inset -12px 0 24px -20px color-mix(in srgb,var(--teal) 55%,transparent),inset 0 18px 24px -20px color-mix(in srgb,var(--teal) 55%,transparent)}
+main{padding:0 clamp(1rem,5vw,4rem) clamp(2rem,4vw,2.5rem);box-shadow:inset 12px 0 24px -20px color-mix(in srgb,var(--teal) 55%,transparent),inset -12px 0 24px -20px color-mix(in srgb,var(--teal) 55%,transparent),inset 0 18px 30px -14px color-mix(in srgb,var(--teal) 65%,transparent)}
 main>:last-child{margin-bottom:0}
 main>.text:last-child{padding-bottom:0}
 .hero{position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:2rem;align-items:center;padding:clamp(2rem,6vw,4rem) 0;border-bottom:0}
