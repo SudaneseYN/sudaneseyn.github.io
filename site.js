@@ -174,6 +174,7 @@
   backToTop.title = backToTop.getAttribute("aria-label");
   backToTop.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 14 7-7 7 7M12 7v12"/></svg>';
   document.body.append(backToTop);
+  const socialIcons = document.querySelector("footer .social-icons");
 
   let scrollFrame = 0;
   const updateScrollControls = () => {
@@ -181,6 +182,15 @@
     const ratio = scrollable > 0 ? Math.min(window.scrollY / scrollable, 1) : 0;
     progress.style.transform = `scaleX(${ratio})`;
     backToTop.classList.toggle("is-visible", window.scrollY > 560);
+    if (socialIcons) {
+      const buttonRect = backToTop.getBoundingClientRect();
+      const socialRect = socialIcons.getBoundingClientRect();
+      const overlapsSocialIcons = buttonRect.right > socialRect.left
+        && buttonRect.left < socialRect.right
+        && buttonRect.bottom > socialRect.top
+        && buttonRect.top < socialRect.bottom;
+      backToTop.classList.toggle("overlaps-social-icons", overlapsSocialIcons);
+    }
     scrollFrame = 0;
   };
   window.addEventListener("scroll", () => {
