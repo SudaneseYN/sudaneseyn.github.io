@@ -148,6 +148,9 @@ main:not([data-page="home"]) .text>h1:first-child::before{position:absolute;inse
 main:not([data-page="home"]) .text>h1:first-child::after{position:absolute;inset-inline:0;bottom:0;height:6px;background:var(--teal);box-shadow:0 -10px 32px color-mix(in srgb,var(--teal) 45%,transparent);content:"";pointer-events:none}
 main[data-page="mission"] .text>h1:first-child::before{background-image:url("images/sudanese-women-in-protests.jpg")}
 main[data-page="vision"] .text>h1:first-child::before{background-image:url("images/freedom-train.jpg")}
+main[data-page="consultations"] .text>h1:first-child{padding-inline-end:clamp(13rem,34vw,23rem)}
+main[data-page="consultations"] .text>h1:first-child::before{background-image:url("images/youth-for-peace-unity-sudan.jpg");background-position:right 1rem center;background-size:auto 88%;background-repeat:no-repeat;opacity:1;mix-blend-mode:normal}
+html[dir="rtl"] main[data-page="consultations"] .text>h1:first-child::before{background-position:left 1rem center}
 .image-credit{margin:-1.35rem 0 1.5rem;color:var(--mute);font-size:.84rem;line-height:1.55}
 .image-credit a{color:var(--link)}
 .text>h2{margin-block:2rem .55rem;padding-inline-start:.85rem;border-inline-start:4px solid var(--orange);color:var(--heading)}
@@ -192,6 +195,11 @@ footer{align-items:center;gap:1rem 1.5rem;border-top:5px solid var(--orange);bor
   main:not([data-page="home"]) .text>h1:first-child{min-height:15rem}
   footer{justify-content:flex-start;gap:.75rem 1rem}
   footer .social-icons{flex-wrap:wrap}
+}
+@media(max-width:480px){
+  main[data-page="consultations"] .text>h1:first-child{padding-inline-end:clamp(7rem,35vw,9.5rem);font-size:clamp(1.1rem,6vw,1.75rem)}
+  main[data-page="consultations"] .text>h1:first-child::before{background-position:right .5rem center;background-size:33vw auto}
+  html[dir="rtl"] main[data-page="consultations"] .text>h1:first-child::before{background-position:left .5rem center}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
