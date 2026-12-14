@@ -148,8 +148,8 @@ main:not([data-page="home"]) .text>h1:first-child::before{position:absolute;inse
 main:not([data-page="home"]) .text>h1:first-child::after{position:absolute;inset-inline:0;bottom:0;height:6px;background:var(--teal);box-shadow:0 -10px 32px color-mix(in srgb,var(--teal) 45%,transparent);content:"";pointer-events:none}
 main[data-page="mission"] .text>h1:first-child::before{background-image:url("images/sudanese-women-in-protests.jpg")}
 main[data-page="vision"] .text>h1:first-child::before{background-image:url("images/freedom-train.jpg")}
-main[data-page="consultations"] .text>h1:first-child{padding-inline-end:clamp(13rem,34vw,23rem)}
-main[data-page="consultations"] .text>h1:first-child::before{background-image:url("images/youth-for-peace-unity-sudan.jpg");background-position:right 1rem center;background-size:auto 88%;background-repeat:no-repeat;opacity:1;mix-blend-mode:normal}
+main[data-page="consultations"] .text>h1:first-child{padding-inline-end:clamp(13rem,34vw,23rem);color:var(--teal-d);background:linear-gradient(135deg,#fff,#f2f7f6)}
+main[data-page="consultations"] .text>h1:first-child::before{background-image:url("images/youth-for-peace-unity-sudan.jpg");background-position:right 1rem center;background-size:auto 96%;background-repeat:no-repeat;opacity:1;mix-blend-mode:multiply}
 html[dir="rtl"] main[data-page="consultations"] .text>h1:first-child::before{background-position:left 1rem center}
 .image-credit{margin:-1.35rem 0 1.5rem;color:var(--mute);font-size:.84rem;line-height:1.55}
 .image-credit a{color:var(--link)}
