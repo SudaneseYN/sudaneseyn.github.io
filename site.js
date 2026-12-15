@@ -65,6 +65,35 @@
     });
   }
 
+  document.querySelectorAll(".media-gallery-grid").forEach((gallery) => {
+    const items = [...gallery.querySelectorAll(":scope > figure")];
+    const actions = gallery.nextElementSibling?.matches(".media-gallery-actions")
+      ? gallery.nextElementSibling
+      : null;
+    const loadMore = actions?.querySelector(".media-gallery-load-more");
+    const status = actions?.querySelector(".media-gallery-status");
+    const pageSize = 96;
+    let visibleCount = Math.min(pageSize, items.length);
+
+    const updateGallery = () => {
+      items.forEach((item, index) => {
+        item.hidden = index >= visibleCount;
+      });
+      if (status) {
+        status.textContent = `${visibleCount} / ${items.length}`;
+      }
+      if (loadMore) {
+        loadMore.hidden = visibleCount >= items.length;
+      }
+    };
+
+    updateGallery();
+    loadMore?.addEventListener("click", () => {
+      visibleCount = Math.min(visibleCount + pageSize, items.length);
+      updateGallery();
+    });
+  });
+
   const facebookFeedCards = document.querySelectorAll(".media-feed-facebook");
   if ("ResizeObserver" in window && CSS.supports("zoom", "1.5")) {
     const fitFacebookFeed = (card) => {

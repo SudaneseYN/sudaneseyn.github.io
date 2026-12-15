@@ -138,9 +138,18 @@ main[data-page="home"]>.media-section{margin-block:0 2.5rem;margin-inline:0;padd
 .media-channels a:hover{background:var(--teal-d);color:#fff}
 .media-page-section{margin-block:0 2rem;padding:clamp(1.2rem,4vw,2.4rem);border:1px solid var(--line);border-top:6px solid var(--orange);border-radius:1rem;background:var(--surface);box-shadow:0 -3px 14px color-mix(in srgb,var(--orange) 28%,transparent),var(--shadow)}
 .media-page-section .media-feed{width:100%}
-.media-gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr));gap:.75rem}
+.media-gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.25rem}
+@media (min-width:600px){.media-gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:900px){.media-gallery-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:.35rem}}
+@media (min-width:1200px){.media-gallery-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.media-gallery-grid figure{border-radius:.3rem;box-shadow:none}
+.media-gallery-grid figure[hidden]{display:none}
+.media-gallery-actions{display:flex;justify-content:center;padding-block-start:1.25rem}
+.media-gallery-load-more{min-width:10rem;padding:.75rem 1.25rem;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font-weight:800;cursor:pointer}
+.media-gallery-load-more:hover{border-color:var(--orange)}
 .media-video-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:1rem}
-.media-gallery-grid figure,.media-video-grid figure{min-width:0;margin:0;overflow:hidden;border-radius:.85rem;background:var(--paper);box-shadow:var(--shadow)}
+.media-gallery-grid figure{min-width:0;margin:0;overflow:hidden;border-radius:.3rem;background:var(--paper);box-shadow:none}
+.media-video-grid figure{min-width:0;margin:0;overflow:hidden;border-radius:.85rem;background:var(--paper);box-shadow:var(--shadow)}
 .media-gallery-open{display:block;width:100%;padding:0;border:0;background:transparent;cursor:zoom-in}
 .media-gallery-open:focus-visible{outline:3px solid var(--orange);outline-offset:-3px}
 .media-gallery-grid img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
