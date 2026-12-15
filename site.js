@@ -42,6 +42,29 @@
     if (!savedTheme) applyTheme(event.matches ? "dark" : "light");
   });
 
+  const imageViewer = document.querySelector(".media-lightbox");
+  if (imageViewer) {
+    const viewerImage = imageViewer.querySelector("img");
+    const viewerCaption = imageViewer.querySelector(".media-lightbox-caption");
+    const closeButton = imageViewer.querySelector(".media-lightbox-close");
+
+    document.querySelectorAll(".media-gallery-open").forEach((button) => {
+      button.addEventListener("click", () => {
+        const image = button.querySelector("img");
+        if (!image) return;
+        viewerImage.src = image.currentSrc || image.src;
+        viewerImage.alt = image.alt;
+        viewerCaption.textContent = button.closest("figure")?.querySelector("figcaption")?.textContent.trim() || image.alt;
+        if (!imageViewer.open) imageViewer.showModal();
+      });
+    });
+
+    closeButton.addEventListener("click", () => imageViewer.close());
+    imageViewer.addEventListener("click", (event) => {
+      if (event.target === imageViewer) imageViewer.close();
+    });
+  }
+
   const facebookFeedCards = document.querySelectorAll(".media-feed-facebook");
   if ("ResizeObserver" in window && CSS.supports("zoom", "1.5")) {
     const fitFacebookFeed = (card) => {
