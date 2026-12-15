@@ -137,6 +137,7 @@ main[data-page="home"]>.media-section{margin-block:0 2.5rem;margin-inline:0;padd
 .media-channels a{padding:.45rem .8rem;border-radius:999px;background:var(--paper);color:var(--link);text-decoration:none}
 .media-channels a:hover{background:var(--teal-d);color:#fff}
 .media-page-section{margin-block:0 2rem;padding:clamp(1.2rem,4vw,2.4rem);border:1px solid var(--line);border-top:6px solid var(--orange);border-radius:1rem;background:var(--surface);box-shadow:0 -3px 14px color-mix(in srgb,var(--orange) 28%,transparent),var(--shadow)}
+.media-page-section[aria-labelledby="channels-title"]{margin-bottom:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none}
 .media-page-section .media-feed{width:100%}
 .media-gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.25rem}
 @media (min-width:600px){.media-gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -188,6 +189,8 @@ main[data-page="projects-campaigns"]>.project-grid{padding-top:1rem}
 .award-recognition{width:min(100%,42rem);margin:1rem 0 2rem}
 .award-recognition img{display:block;width:100%;height:auto;border-radius:1rem;box-shadow:var(--shadow)}
 .award-recognition figcaption{margin-top:.5rem;color:var(--mute);font-size:.875rem}
+.award-recognition-video{margin-top:.75rem;aspect-ratio:16/9;background:#000}
+.award-recognition-video iframe{display:block;width:100%;height:100%;border:0}
 .award-recognition a{color:var(--link)}
 .social-icons{display:flex;align-items:center;gap:.2rem}
 .social-icons a{display:inline-flex;align-items:center;justify-content:center;width:2.6rem;height:2.7rem;margin:0!important;border:0;border-radius:0;background:transparent;color:inherit;text-decoration:none;transition:transform .2s ease,color .2s ease}
