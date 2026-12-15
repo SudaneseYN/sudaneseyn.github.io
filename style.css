@@ -32,6 +32,7 @@ footer p{margin:0}
 [dir=rtl] .hero h1{line-height:1.25;letter-spacing:0}
 nav .lang{border:2px solid var(--teal-d);padding:.1rem .7rem;font-weight:700}
 .pubs{margin-top:2.5rem;padding-top:1.5rem;border-top:6px solid var(--orange)}.pubs ul{padding-inline-start:1.2rem}.pubs li{margin-bottom:.8rem}
+main[data-page="publications"]>.publication-catalog{margin-top:1.5rem}
 .hero+.grid+.pubs{margin-bottom:3rem}
 footer .social a{color:#fff;margin-inline:.15rem}footer p{margin:.1rem 0}
 .text.wide{max-width:56rem}
