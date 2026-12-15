@@ -145,6 +145,7 @@ main[data-page="home"]>.media-section{margin-block:0 2.5rem;margin-inline:0;padd
 .media-gallery-open:focus-visible{outline:3px solid var(--orange);outline-offset:-3px}
 .media-gallery-grid img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
 .media-gallery-grid figcaption,.media-video-grid figcaption{display:grid;gap:.35rem;padding:.85rem 1rem}
+.media-gallery-grid figure>figcaption{display:none}
 .media-gallery-grid figcaption small{color:var(--mute);font-size:.8rem}
 .media-lightbox{position:relative;width:min(94vw,80rem);max-width:none;max-height:92vh;padding:2.75rem 1rem 1rem;border:1px solid var(--line);border-radius:1rem;background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
 .media-lightbox::backdrop{background:rgb(0 0 0 / 85%)}
