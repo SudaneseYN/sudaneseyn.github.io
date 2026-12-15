@@ -162,14 +162,14 @@ main[data-page="projects-campaigns"]>.project-grid{padding-top:1rem}
 .award-recognition img{display:block;width:100%;height:auto;border-radius:1rem;box-shadow:var(--shadow)}
 .award-recognition figcaption{margin-top:.5rem;color:var(--mute);font-size:.875rem}
 .award-recognition a{color:var(--link)}
-.social-icons{display:flex;align-items:center;gap:.65rem}
-.social-icons a{display:inline-flex;align-items:center;justify-content:center;width:2.7rem;height:2.7rem;margin:0!important;border:0;border-radius:0;background:transparent;color:inherit;text-decoration:none;transition:transform .2s ease,color .2s ease}
+.social-icons{display:flex;align-items:center;gap:.2rem}
+.social-icons a{display:inline-flex;align-items:center;justify-content:center;width:2.6rem;height:2.7rem;margin:0!important;border:0;border-radius:0;background:transparent;color:inherit;text-decoration:none;transition:transform .2s ease,color .2s ease}
 .social-icons a:hover{transform:translateY(-3px)}
 .social-icons a:nth-child(1):hover{color:#1877f2}
 .social-icons a:nth-child(2):hover{color:#ddd}
 .social-icons a:nth-child(3):hover{color:#25f4ee}
 .social-icons a:nth-child(4):hover{color:#70b5f9}
-.social-icons svg{width:1.22rem;height:1.22rem;fill:currentColor}
+.social-icons svg{width:1.6rem;height:1.6rem;fill:currentColor}
 .social-icons .icon-x{fill:currentColor;stroke:none}
 .footer-links{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem;margin:0}
 .footer-links a{color:#fff}
