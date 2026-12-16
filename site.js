@@ -46,17 +46,41 @@
   if (imageViewer) {
     const viewerImage = imageViewer.querySelector("img");
     const viewerCaption = imageViewer.querySelector(".media-lightbox-caption");
+    const viewerCount = imageViewer.querySelector(".media-lightbox-count");
     const closeButton = imageViewer.querySelector(".media-lightbox-close");
+    const previousButton = imageViewer.querySelector(".media-lightbox-previous");
+    const nextButton = imageViewer.querySelector(".media-lightbox-next");
+    const imageButtons = [...document.querySelectorAll(".media-gallery-grid .media-gallery-open")];
+    let activeImageIndex = -1;
 
-    document.querySelectorAll(".media-gallery-open").forEach((button) => {
+    const showImage = (index) => {
+      activeImageIndex = (index + imageButtons.length) % imageButtons.length;
+      const button = imageButtons[activeImageIndex];
+      const image = button?.querySelector("img");
+      if (!image) return;
+      viewerImage.src = image.currentSrc || image.src;
+      viewerImage.alt = image.alt;
+      viewerCaption.textContent = button.closest("figure")?.querySelector("figcaption")?.textContent.trim() || image.alt;
+      viewerCount.textContent = `${activeImageIndex + 1} / ${imageButtons.length}`;
+    };
+
+    imageButtons.forEach((button, index) => {
       button.addEventListener("click", () => {
-        const image = button.querySelector("img");
-        if (!image) return;
-        viewerImage.src = image.currentSrc || image.src;
-        viewerImage.alt = image.alt;
-        viewerCaption.textContent = button.closest("figure")?.querySelector("figcaption")?.textContent.trim() || image.alt;
+        showImage(index);
         if (!imageViewer.open) imageViewer.showModal();
       });
+    });
+
+    previousButton.addEventListener("click", () => showImage(activeImageIndex - 1));
+    nextButton.addEventListener("click", () => showImage(activeImageIndex + 1));
+    imageViewer.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowLeft") {
+        event.preventDefault();
+        showImage(activeImageIndex - 1);
+      } else if (event.key === "ArrowRight") {
+        event.preventDefault();
+        showImage(activeImageIndex + 1);
+      }
     });
 
     closeButton.addEventListener("click", () => imageViewer.close());
