@@ -195,13 +195,13 @@ main:not([data-page="home"]) .text>h1:first-child::before{position:absolute;inse
 main:not([data-page="home"]) .text>h1:first-child::after{position:absolute;inset-inline:0;bottom:0;height:6px;background:var(--teal);box-shadow:0 -10px 32px color-mix(in srgb,var(--teal) 45%,transparent);content:"";pointer-events:none}
 main[data-page="about"] .text>h1:first-child::before{background-position:center 62%}
 main[data-page="mission"] .text>h1:first-child::before{background-image:url("images/sudanese-women-in-protests.jpg");background-position:center 42%}
-[dir="rtl"] main[data-page="mission"] .text>h1:first-child{justify-content:flex-end;align-items:flex-start}
+[dir="rtl"] main[data-page="mission"] .text>h1:first-child{justify-content:flex-end;align-items:flex-end}
 main[data-page="vision"] .text>h1:first-child::before{background-image:url("images/freedom-train.jpg");background-position:center 64%}
 main[data-page="publications"] .text>h1:first-child::before{background-position:center 68%}
 main[data-page="consultations"] .text>h1:first-child::before{background-position:center 57%}
 main[data-page="projects-campaigns"] .text>h1:first-child::before{background-position:center 52%}
 main[data-page="consultations"] .text>h1:first-child{font-size:clamp(1.75rem,4vw,3rem)}
-main[data-page="projects-campaigns"] .text>h1:first-child{justify-content:space-between;align-items:center;gap:1rem;padding-inline:clamp(1rem,3vw,2.5rem);font-size:clamp(1.75rem,4vw,3rem)}
+main[data-page="projects-campaigns"] .text>h1:first-child{justify-content:space-between;align-items:flex-end;gap:1rem;padding-inline:clamp(1rem,3vw,2.5rem);font-size:clamp(1.75rem,4vw,3rem)}
 main[data-page="projects-campaigns"]>.text.wide{padding-bottom:1rem}
 main[data-page="projects-campaigns"]>.project-grid{padding-top:1rem}
 .image-credit{margin:-1.35rem 0 1.5rem;color:var(--mute);font-size:.84rem;line-height:1.55}
