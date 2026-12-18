@@ -108,7 +108,7 @@ main[data-page="home"]>.hero{position:relative;grid-template-columns:minmax(0,1.
 main[data-page="home"]>.hero>div{width:100%;min-width:0;max-width:48rem}
 main[data-page="home"] .hero h1{font-size:clamp(2rem,5vw,4.5rem);line-height:1.2;text-wrap:balance;color:var(--heading)}
 [dir=rtl] main[data-page="home"] .hero h1{line-height:1.2}
-main[data-page="home"] .hero h1 em{display:inline-block;white-space:nowrap;vertical-align:baseline;padding:0 .18em;margin-inline:.06em;background:var(--orange);color:var(--accent-ink);border-radius:.08em}
+main[data-page="home"] .hero h1 em{display:inline-block;white-space:nowrap;vertical-align:middle;padding:0 .18em;margin-inline:.06em;background:var(--orange);color:var(--accent-ink);border-radius:.08em}
 main[data-page="home"] .hero .lead{max-width:40rem;color:var(--ink);font-size:clamp(1.1rem,2vw,1.35rem)}
 main[data-page="home"] .hero .btn{border-radius:999px}
 main[data-page="home"] .hero img{display:block;width:min(100%,26rem);max-width:26rem;height:auto;object-fit:contain;justify-self:center;align-self:center;margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;filter:drop-shadow(0 10px 14px color-mix(in srgb,var(--teal-d) 26%,transparent));transform:none}
