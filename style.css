@@ -50,7 +50,7 @@ nav .lang{display:inline-flex;align-items:center;justify-content:center;width:2.
 nav .lang span{display:none}
 nav .lang:hover{background:transparent;color:var(--orange);transform:none}
 .language-icon{width:1.15rem;height:1.15rem;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.site-menu{display:flex;align-items:center}
+.site-menu{position:relative;display:flex;align-items:center}
 .menu-toggle{display:inline-flex;align-items:center;justify-content:center;width:2.6rem;height:2.6rem;gap:0;padding:0;border:0;border-radius:0;background:transparent;color:var(--ink);font:inherit;font-weight:700;cursor:pointer;list-style:none;transition:color .2s ease}
 .menu-toggle::-webkit-details-marker{display:none}
 .menu-toggle::marker{content:""}
@@ -61,7 +61,7 @@ nav .lang:hover{background:transparent;color:var(--orange);transform:none}
 .site-menu[open] .menu-toggle-icon span:first-child{transform:translateY(.375rem) rotate(45deg)}
 .site-menu[open] .menu-toggle-icon span:nth-child(2){opacity:0}
 .site-menu[open] .menu-toggle-icon span:last-child{transform:translateY(-.375rem) rotate(-45deg)}
-.site-menu-panel{position:absolute;top:calc(100% + .5rem);left:50%;z-index:80;width:min(92vw,30rem);padding:1.35rem;transform:translateX(-50%);border:0;border-radius:1rem;background:color-mix(in srgb,var(--surface) 76%,transparent);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:0 12px 30px color-mix(in srgb,var(--teal-d) 18%,transparent);animation:menu-panel-in .2s ease-out both}
+.site-menu-panel{position:absolute;top:calc(100% + .5rem);inset-inline-end:0;z-index:80;width:min(92vw,30rem);max-height:calc(100dvh - 7rem);overflow-y:auto;overscroll-behavior:contain;padding:1.35rem;transform:none;border:0;border-radius:1rem;background:color-mix(in srgb,var(--surface) 76%,transparent);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:0 12px 30px color-mix(in srgb,var(--teal-d) 18%,transparent);animation:menu-panel-in .2s ease-out both}
 .menu-groups{display:grid;grid-template-columns:1fr;gap:.35rem}
 .menu-group{min-width:0}
 .menu-group>summary{display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.45rem .6rem;border-radius:.6rem;color:var(--heading);font-weight:700;cursor:pointer;list-style:none;transition:background .18s ease,color .18s ease}
