@@ -177,13 +177,17 @@ main[data-page="home"] .pubs{margin-bottom:3rem;padding:clamp(1.2rem,4vw,2.4rem)
 main[data-page="home"]{padding-bottom:clamp(4rem,8vw,5rem)}
 main[data-page="home"]>.pubs:last-child{margin-bottom:0}
 main:not([data-page="home"]) .text{padding-top:clamp(1rem,2.5vw,1.5rem)}
-main:not([data-page="home"]) .text>h1:first-child{display:flex;align-items:flex-end;min-height:clamp(11rem,22vw,15rem);margin:clamp(2rem,4vw,3rem) 0 2rem;padding:clamp(1.5rem,5vw,3rem);border:0;border-top:6px solid var(--orange);border-radius:1.1rem;color:#fff;background:linear-gradient(135deg,#102223,#1d5654);box-shadow:0 0 24px color-mix(in srgb,var(--orange) 34%,transparent),var(--shadow)}
+main:not([data-page="home"]) .text>h1:first-child{display:flex;align-items:flex-end;min-height:clamp(16rem,30vw,23rem);margin:clamp(2rem,4vw,3rem) 0 2rem;padding:clamp(1.5rem,5vw,3rem);border:0;border-top:6px solid var(--orange);border-radius:1.1rem;color:#fff;background:linear-gradient(135deg,#102223,#1d5654);box-shadow:0 0 24px color-mix(in srgb,var(--orange) 34%,transparent),var(--shadow)}
 main:not([data-page="home"]) .text>h1:first-child{position:relative;isolation:isolate;overflow:hidden}
-main:not([data-page="home"]) .text>h1:first-child::before{position:absolute;inset:0;z-index:-1;background:url("images/revolution-sit-in.jpg") center 48%/cover;content:"";opacity:.34;mix-blend-mode:screen;pointer-events:none}
+main:not([data-page="home"]) .text>h1:first-child::before{position:absolute;inset:0;z-index:-1;background:url("images/revolution-sit-in.jpg") center 55%/cover;content:"";opacity:.34;mix-blend-mode:screen;pointer-events:none}
 main:not([data-page="home"]) .text>h1:first-child::after{position:absolute;inset-inline:0;bottom:0;height:6px;background:var(--teal);box-shadow:0 -10px 32px color-mix(in srgb,var(--teal) 45%,transparent);content:"";pointer-events:none}
-main[data-page="mission"] .text>h1:first-child::before{background-image:url("images/sudanese-women-in-protests.jpg")}
+main[data-page="about"] .text>h1:first-child::before{background-position:center 62%}
+main[data-page="mission"] .text>h1:first-child::before{background-image:url("images/sudanese-women-in-protests.jpg");background-position:center 42%}
 [dir="rtl"] main[data-page="mission"] .text>h1:first-child{justify-content:flex-end;align-items:flex-start}
-main[data-page="vision"] .text>h1:first-child::before{background-image:url("images/freedom-train.jpg")}
+main[data-page="vision"] .text>h1:first-child::before{background-image:url("images/freedom-train.jpg");background-position:center 64%}
+main[data-page="publications"] .text>h1:first-child::before{background-position:center 68%}
+main[data-page="consultations"] .text>h1:first-child::before{background-position:center 57%}
+main[data-page="projects-campaigns"] .text>h1:first-child::before{background-position:center 52%}
 main[data-page="consultations"] .text>h1:first-child{font-size:clamp(1.75rem,4vw,3rem)}
 main[data-page="projects-campaigns"] .text>h1:first-child{justify-content:space-between;align-items:center;gap:1rem;padding-inline:clamp(1rem,3vw,2.5rem);font-size:clamp(1.75rem,4vw,3rem)}
 main[data-page="projects-campaigns"]>.text.wide{padding-bottom:1rem}
@@ -236,7 +240,7 @@ footer{align-items:center;gap:1rem 1.5rem;border-top:5px solid var(--orange);bor
   main[data-page="home"] .hero img{width:min(90vw,26rem);max-width:26rem}
   main[data-page="home"] .hero h1{text-align:center}
   [dir="ltr"] main[data-page="home"] .hero h1 em{white-space:normal}
-  main[data-page="consultations"] .text>h1:first-child{min-height:11rem;font-size:clamp(1.25rem,5vw,1.8rem)}
+  main[data-page="consultations"] .text>h1:first-child{font-size:clamp(1.25rem,5vw,1.8rem)}
   main[data-page="projects-campaigns"] .text>h1:first-child{font-size:clamp(1.4rem,5vw,2rem)}
   footer{justify-content:flex-start;gap:.75rem 1rem}
   footer .social-icons{flex-wrap:wrap}
