@@ -72,43 +72,22 @@
     musicPlayer.setAttribute("aria-label", root.lang === "ar" ? "الموسيقى المميزة" : "Featured music");
 
     const frame = document.createElement("iframe");
-    const spotifyTrackUri = "spotify:track:1leHiCMA4xCTrX7JRtLASf";
-    frame.src = "https://open.spotify.com/embed/track/1leHiCMA4xCTrX7JRtLASf?utm_source=generator&si=c357685865654b0a";
-    frame.title = root.lang === "ar" ? "مشغل موسيقى Spotify" : "Spotify music player";
-    frame.allow = "autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture";
+    frame.src = "https://www.youtube-nocookie.com/embed/dYQjTa9ej2w?autoplay=1&playsinline=1&rel=0";
+    frame.title = root.lang === "ar"
+      ? "نشيد علم - ود الزين (فيديو موسيقي رسمي)"
+      : "Nasheed Alam - WD Alzain (Official Music Video)";
+    frame.allow = "autoplay; encrypted-media; picture-in-picture; web-share";
     frame.allowFullscreen = true;
+    frame.referrerPolicy = "strict-origin-when-cross-origin";
     frame.loading = "eager";
 
     const fallback = document.createElement("p");
     fallback.textContent = root.lang === "ar"
-      ? "إذا لم يبدأ التشغيل تلقائيًا، اضغط تشغيل في مشغل Spotify."
-      : "If playback does not start automatically, press Play in the Spotify player.";
+      ? "إذا لم يبدأ التشغيل تلقائيًا، اضغط تشغيل في مشغل YouTube."
+      : "If playback does not start automatically, press Play in the YouTube player.";
 
     musicPlayer.append(frame, fallback);
     document.body.append(musicPlayer);
-
-    const previousSpotifyReady = window.onSpotifyIframeApiReady;
-    window.onSpotifyIframeApiReady = (iframeApi) => {
-      window.onSpotifyIframeApiReady = previousSpotifyReady;
-      if (musicPlayer && getKhartoumDate() === musicDate && frame.isConnected) {
-        const embed = document.createElement("div");
-        musicPlayer.replaceChild(embed, frame);
-        iframeApi.createController(embed, {
-          uri: spotifyTrackUri,
-          width: "100%",
-          height: "152",
-        }, (controller) => controller.play());
-      }
-      previousSpotifyReady?.(iframeApi);
-    };
-
-    const spotifyApi = document.createElement("script");
-    spotifyApi.src = "https://open.spotify.com/embed/iframe-api/v1";
-    spotifyApi.async = true;
-    spotifyApi.addEventListener("error", (error) => {
-      console.error("Spotify iFrame API failed to load; use the embedded player controls.", error);
-    });
-    document.body.append(spotifyApi);
     return currentDate;
   };
 
