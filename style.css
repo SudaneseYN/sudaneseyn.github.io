@@ -104,7 +104,7 @@ input,textarea,.fs-input,.fs-textarea{background:var(--surface);color:var(--ink)
 .fs-button{display:inline-block;background:var(--teal-d);color:#fff;border:2px solid var(--teal-d);padding:.7rem 1.4rem;font:600 1rem Archivo,sans-serif;cursor:pointer}
 .fs-button:hover{background:var(--orange);border-color:var(--orange);color:var(--accent-ink)}
 main[data-page="home"]{padding-top:0}
-main[data-page="home"]>.hero{position:relative;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(1.5rem,3vw,3rem);background:var(--paper);color:var(--ink);border-bottom:0}
+main[data-page="home"]>.hero{position:relative;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(1.5rem,3vw,3rem);padding-block-start:.4rem;background:var(--paper);color:var(--ink);border-bottom:0}
 main[data-page="home"]>.hero>div{width:100%;min-width:0;max-width:48rem}
 main[data-page="home"] .hero h1{font-size:clamp(2rem,5vw,4.5rem);line-height:1.2;text-wrap:balance;color:var(--heading)}
 [dir=rtl] main[data-page="home"] .hero h1{line-height:1.2}
@@ -189,7 +189,7 @@ main[data-page="home"] .pubs{margin-bottom:3rem;padding:clamp(1.2rem,4vw,2.4rem)
 main[data-page="home"]{padding-bottom:clamp(4rem,8vw,5rem)}
 main[data-page="home"]>.pubs:last-child{margin-bottom:0}
 main:not([data-page="home"]) .text{padding-top:clamp(1rem,5vw,4rem)}
-main:not([data-page="home"]) .text>h1:first-child{display:flex;align-items:flex-end;min-height:clamp(16rem,30vw,23rem);margin:0 0 2rem;padding:clamp(1.5rem,5vw,3rem);border:0;border-top:6px solid var(--orange);border-radius:1.1rem;color:#fff;background:linear-gradient(135deg,#102223,#1d5654);box-shadow:0 0 24px color-mix(in srgb,var(--orange) 34%,transparent),var(--shadow)}
+main:not([data-page="home"]) .text>h1:first-child{display:flex;align-items:flex-end;min-height:clamp(16rem,54.7vw,38.125rem);margin:0 0 2rem;padding:clamp(1.5rem,5vw,3rem);border:0;border-top:6px solid var(--orange);border-radius:1.1rem;color:#fff;background:linear-gradient(135deg,#102223,#1d5654);box-shadow:0 0 24px color-mix(in srgb,var(--orange) 34%,transparent),var(--shadow)}
 main:not([data-page="home"]) .text>h1:first-child{position:relative;isolation:isolate;overflow:hidden}
 main:not([data-page="home"]) .text>h1:first-child::before{position:absolute;inset:0;z-index:-1;background:url("images/revolution-sit-in.jpg") center 55%/cover;content:"";opacity:.34;mix-blend-mode:screen;pointer-events:none}
 main:not([data-page="home"]) .text>h1:first-child::after{position:absolute;inset-inline:0;bottom:0;height:6px;background:var(--teal);box-shadow:0 -10px 32px color-mix(in srgb,var(--teal) 45%,transparent);content:"";pointer-events:none}
@@ -250,7 +250,7 @@ footer{align-items:center;gap:1rem 1.5rem;border-top:5px solid var(--orange);bor
   .media-feed-facebook iframe{height:40rem}
   .media-page-section[aria-labelledby="x-title"]{margin-inline:-.5rem;padding:1rem}
   .media-feed-x{padding:.5rem}
-  main[data-page="home"]>.hero{grid-template-columns:1fr;padding-block:3.5rem}
+  main[data-page="home"]>.hero{grid-template-columns:1fr;padding-block:.4rem 3.5rem}
   main[data-page="home"] .hero img{width:min(90vw,26rem);max-width:26rem}
   main[data-page="home"] .hero h1{text-align:center}
   [dir="ltr"] main[data-page="home"] .hero h1 em{white-space:normal}
