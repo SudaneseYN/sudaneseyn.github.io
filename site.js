@@ -42,6 +42,81 @@
     if (!savedTheme) applyTheme(event.matches ? "dark" : "light");
   });
 
+  const musicDate = "2026-12-20";
+  const musicDateFormatter = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Africa/Khartoum",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  });
+  let musicPlayer = null;
+
+  const getKhartoumDate = () => {
+    const dateParts = new Map(musicDateFormatter.formatToParts(new Date()).map(({ type, value }) => [type, value]));
+    return `${dateParts.get("year")}-${dateParts.get("month")}-${dateParts.get("day")}`;
+  };
+
+  const updateMusicPlayer = () => {
+    const currentDate = getKhartoumDate();
+
+    if (currentDate !== musicDate) {
+      musicPlayer?.remove();
+      musicPlayer = null;
+      return currentDate;
+    }
+
+    if (musicPlayer) return currentDate;
+
+    musicPlayer = document.createElement("aside");
+    musicPlayer.className = "site-music-player";
+    musicPlayer.setAttribute("aria-label", root.lang === "ar" ? "الموسيقى المميزة" : "Featured music");
+
+    const frame = document.createElement("iframe");
+    const spotifyTrackUri = "spotify:track:1leHiCMA4xCTrX7JRtLASf";
+    frame.src = "https://open.spotify.com/embed/track/1leHiCMA4xCTrX7JRtLASf?utm_source=generator&si=c357685865654b0a";
+    frame.title = root.lang === "ar" ? "مشغل موسيقى Spotify" : "Spotify music player";
+    frame.allow = "autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture";
+    frame.allowFullscreen = true;
+    frame.loading = "eager";
+
+    const fallback = document.createElement("p");
+    fallback.textContent = root.lang === "ar"
+      ? "إذا لم يبدأ التشغيل تلقائيًا، اضغط تشغيل في مشغل Spotify."
+      : "If playback does not start automatically, press Play in the Spotify player.";
+
+    musicPlayer.append(frame, fallback);
+    document.body.append(musicPlayer);
+
+    const previousSpotifyReady = window.onSpotifyIframeApiReady;
+    window.onSpotifyIframeApiReady = (iframeApi) => {
+      window.onSpotifyIframeApiReady = previousSpotifyReady;
+      if (musicPlayer && getKhartoumDate() === musicDate && frame.isConnected) {
+        const embed = document.createElement("div");
+        musicPlayer.replaceChild(embed, frame);
+        iframeApi.createController(embed, {
+          uri: spotifyTrackUri,
+          width: "100%",
+          height: "152",
+        }, (controller) => controller.play());
+      }
+      previousSpotifyReady?.(iframeApi);
+    };
+
+    const spotifyApi = document.createElement("script");
+    spotifyApi.src = "https://open.spotify.com/embed/iframe-api/v1";
+    spotifyApi.async = true;
+    spotifyApi.addEventListener("error", (error) => {
+      console.error("Spotify iFrame API failed to load; use the embedded player controls.", error);
+    });
+    document.body.append(spotifyApi);
+    return currentDate;
+  };
+
+  updateMusicPlayer();
+  const musicPlayerTimer = window.setInterval(() => {
+    if (updateMusicPlayer() > musicDate) window.clearInterval(musicPlayerTimer);
+  }, 60_000);
+
   const imageViewer = document.querySelector(".media-lightbox");
   if (imageViewer) {
     const viewerImage = imageViewer.querySelector("img");
